@@ -1,0 +1,12 @@
+== 1.3.3 == 12-12-2024
+* UI Update
+* Auto update feature
+
+== 1.3.2 ==
+* Compatibility with OTP add-on
+
+== 1.3.1 ==
+* Fix PHP error
+
+== 1.3 ==
+* Added manual approval option

@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2021-04-14 19:04+0100\n"
+"PO-Revision-Date: 2021-04-14 19:21+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.1\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: functions.php:21
+msgid "Enter Competition"
+msgstr "Enter Competition"
+
+#: functions.php:21
+msgid "Enter"
+msgstr "Enter"
+
+#: functions.php:29
+msgid "Choose an answer..."
+msgstr "Choose an answer..."
+
+#: functions.php:36
+msgid " Entries Left!"
+msgstr " Entries Left!"
+
+#: functions.php:51
+msgid " Per Ticket"
+msgstr " Per Ticket"
+
+#: functions.php:121 functions.php:145
+msgid "Entry"
+msgstr "Entry"
+
+#: functions.php:125
+msgid "End Date"
+msgstr "End Date"
+
+#: functions.php:130 woocommerce/single-product/participate.php:51
+msgid "Ticket Limit"
+msgstr "Ticket Limit"
+
+#: woocommerce/single-product/participate.php:27
+msgid "Prize"
+msgstr "Prize"
+
+#: woocommerce/single-product/participate.php:35
+msgid "Delivery"
+msgstr "Delivery"
+
+#: woocommerce/single-product/participate.php:40
+msgid "Competition Ends"
+msgstr "Competition Ends"
+
+#: woocommerce/single-product/participate.php:45
+msgid "Minimum Tickets Sold"
+msgstr "Minimum Tickets Sold"
+
+#: woocommerce/single-product/participate.php:57
+msgid "This competition will have"
+msgstr "This competition will have"
+
+#: woocommerce/single-product/participate.php:65
+msgid "Sold"
+msgstr "Sold"
+
+#: woocommerce/single-product/participate.php:79
+msgid "Time Remaining:"
+msgstr "Time Remaining:"
+
+#: woocommerce/single-product/participate.php:92
+msgid "Lottery starts in:"
+msgstr "Lottery starts in:"
+
+#: woocommerce/single-product/participate.php:96
+msgid "Lottery starts:"
+msgstr "Lottery starts:"
+
+#: woocommerce/single-product/participate.php:97
+msgid "Lottery ends:"
+msgstr "Lottery ends:"

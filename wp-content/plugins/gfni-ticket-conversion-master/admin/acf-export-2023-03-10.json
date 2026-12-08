@@ -1,0 +1,406 @@
+[
+    {
+        "key": "group_624ad9c6d0da0",
+        "title": "Ticket Cards",
+        "fields": [
+            {
+                "key": "field_624adaa65c7b0",
+                "label": "Custom Ticket Cards",
+                "name": "custom_ticket_cards",
+                "type": "true_false",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "message": "",
+                "default_value": 0,
+                "ui": 0,
+                "ui_on_text": "",
+                "ui_off_text": ""
+            },
+            {
+                "key": "field_624adaf55c7b1",
+                "label": "Ticket Cards",
+                "name": "ticket_cards",
+                "type": "repeater",
+                "instructions": "Add between 4 and 8 ticket cards.",
+                "required": 0,
+                "conditional_logic": [
+                    [
+                        {
+                            "field": "field_624adaa65c7b0",
+                            "operator": "==",
+                            "value": "1"
+                        }
+                    ]
+                ],
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "table",
+                "pagination": 0,
+                "min": 1,
+                "max": 8,
+                "collapsed": "",
+                "button_label": "Add Row",
+                "rows_per_page": 20,
+                "sub_fields": [
+                    {
+                        "key": "field_624adb3f5c7b2",
+                        "label": "Ticket Amount",
+                        "name": "ticket_amount",
+                        "type": "number",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "min": 1,
+                        "max": "",
+                        "step": 1,
+                        "parent_repeater": "field_624adaf55c7b1"
+                    },
+                    {
+                        "key": "field_624adb645c7b3",
+                        "label": "Discount Percentage",
+                        "name": "discount_percentage",
+                        "type": "number",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "min": "",
+                        "max": "",
+                        "step": "",
+                        "parent_repeater": "field_624adaf55c7b1"
+                    }
+                ]
+            },
+            {
+                "key": "field_624adb705c7b4",
+                "label": "Disable Odds Calculator",
+                "name": "disable_odds_calculator",
+                "type": "true_false",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "message": "",
+                "default_value": 0,
+                "ui": 0,
+                "ui_on_text": "",
+                "ui_off_text": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "product"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": 0
+    },
+    {
+        "key": "group_624cafb98b337",
+        "title": "GFNI Ticket Conversion Plugin",
+        "fields": [
+            {
+                "key": "field_624cb0018965c",
+                "label": "Checkout Bonus Title",
+                "name": "checkout_bonus_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "The Bonus Draw",
+                "placeholder": "",
+                "prepend": "",
+                "append": "",
+                "maxlength": ""
+            },
+            {
+                "key": "field_624cb04a8965d",
+                "label": "Default Ticket Cards",
+                "name": "default_ticket_cards",
+                "type": "repeater",
+                "instructions": "Add between 4 and 8 ticket cards - These can be overwritten in each product.",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "table",
+                "pagination": 0,
+                "min": 0,
+                "max": 8,
+                "collapsed": "",
+                "button_label": "Add Row",
+                "rows_per_page": 20,
+                "sub_fields": [
+                    {
+                        "key": "field_624cb1468965e",
+                        "label": "Ticket Amount",
+                        "name": "ticket_amount",
+                        "type": "number",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "min": "",
+                        "max": "",
+                        "step": "",
+                        "parent_repeater": "field_624cb04a8965d"
+                    },
+                    {
+                        "key": "field_624cb1518965f",
+                        "label": "Discount Percentage",
+                        "name": "discount_percentage",
+                        "type": "number",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "%",
+                        "min": "",
+                        "max": "",
+                        "step": "",
+                        "parent_repeater": "field_624cb04a8965d"
+                    }
+                ]
+            },
+            {
+                "key": "field_640af84409bf1",
+                "label": "Instant Wins Admin Email Notification",
+                "name": "instant_wins_admin_email_notification",
+                "type": "email",
+                "instructions": "If empty this value defaults to the admin email address.",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "options_page",
+                    "operator": "==",
+                    "value": "raffle-options"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": 0
+    },
+    {
+        "key": "group_62a30cd8ce9db",
+        "title": "Instant Wins",
+        "fields": [
+            {
+                "key": "field_62a30ce2fd606",
+                "label": "Instant Tickets & Prizes",
+                "name": "instant_tickets_prizes",
+                "type": "repeater",
+                "instructions": "Add your winning instant ticket numbers + the prize related to them. This will be used to display on your competition page but also email the site admin and the winner when they win.",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "layout": "table",
+                "pagination": 1,
+                "rows_per_page": 20,
+                "min": 0,
+                "max": 0,
+                "collapsed": "",
+                "button_label": "Add Row",
+                "sub_fields": [
+                    {
+                        "key": "field_62a30dbdfd607",
+                        "label": "Winning Ticket",
+                        "name": "winning_ticket",
+                        "type": "number",
+                        "instructions": "Make this ticket number is equal to or less than your max tickets.",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "min": 1,
+                        "max": "",
+                        "step": "",
+                        "parent_repeater": "field_62a30ce2fd606"
+                    },
+                    {
+                        "key": "field_62a30e5efd608",
+                        "label": "Prize",
+                        "name": "instant_prize",
+                        "type": "text",
+                        "instructions": "Add a short description of your prize!",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": "",
+                        "parent_repeater": "field_62a30ce2fd606"
+                    },
+                    {
+                        "key": "field_640b01f0e32ee",
+                        "label": "Credit Wallet Automatically",
+                        "name": "credit_wallet_automatically",
+                        "type": "true_false",
+                        "instructions": "By selecting this box, the user will be credited the amount in the following box and not the \"Prize\" box The prize box is only for DISPLAY.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "message": "",
+                        "default_value": 0,
+                        "ui": 0,
+                        "ui_on_text": "",
+                        "ui_off_text": "",
+                        "parent_repeater": "field_62a30ce2fd606"
+                    },
+                    {
+                        "key": "field_640b0261e32ef",
+                        "label": "Win Credit Amount",
+                        "name": "win_credit_amount",
+                        "type": "number",
+                        "instructions": "This is the amount of credit that will be added to a customers account instantly if won. Whole Amounts Only.",
+                        "required": 1,
+                        "conditional_logic": [
+                            [
+                                {
+                                    "field": "field_640b01f0e32ee",
+                                    "operator": "==",
+                                    "value": "1"
+                                }
+                            ]
+                        ],
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": 1,
+                        "max": "",
+                        "placeholder": "",
+                        "step": 1,
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_62a30ce2fd606"
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "product"
+                }
+            ]
+        ],
+        "menu_order": 1,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": 0
+    }
+]

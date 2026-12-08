@@ -1,0 +1,87 @@
+[
+    {
+        "key": "group_62a30cd8ce9db",
+        "title": "Instant Wins",
+        "fields": [
+            {
+                "key": "field_62a30ce2fd606",
+                "label": "Instant Tickets & Prizes",
+                "name": "instant_tickets_prizes",
+                "type": "repeater",
+                "instructions": "Add your winning instant ticket numbers + the prize related to them. This will be used to display on your competition page but also email the site admin and the winner when they win.",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "",
+                "min": 0,
+                "max": 0,
+                "layout": "table",
+                "button_label": "",
+                "sub_fields": [
+                    {
+                        "key": "field_62a30dbdfd607",
+                        "label": "Winning Ticket",
+                        "name": "winning_ticket",
+                        "type": "number",
+                        "instructions": "Make this ticket number is equal to or less than your max tickets.",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "min": 1,
+                        "max": "",
+                        "step": ""
+                    },
+                    {
+                        "key": "field_62a30e5efd608",
+                        "label": "Prize",
+                        "name": "instant_prize",
+                        "type": "text",
+                        "instructions": "Add a short description of your prize!",
+                        "required": 1,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "maxlength": ""
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "product"
+                }
+            ]
+        ],
+        "menu_order": 1,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": 0
+    }
+]

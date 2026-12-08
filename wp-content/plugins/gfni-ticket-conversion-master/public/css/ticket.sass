@@ -1,0 +1,104 @@
+ @mixin pseudo-ready($position: absolute){
+  position: relative;
+  &::before, &::after{
+    content: '';
+    position: $position;
+  }
+}
+.instant-wins-title{
+    text-align: center;
+
+}
+.instant-wins{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+    margin-bottom: 4rem;
+
+
+  .instant-win{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 100px;
+    line-height: 100px;
+    text-align: center;
+
+    background: var(--color-content-primary);
+
+
+
+    box-shadow: 0 25px 10px -20px rgba(#000, .18);
+    border-left: 3px dotted var(--color-content-bg);
+    margin-bottom: 10px;
+
+      &:nth-child(1){
+          border-left: 0px dotted var(--color-content-bg);
+      }
+
+
+    @include pseudo-ready();
+
+    &::before{
+      width: 30px;
+      height: 30px;
+      background: var(--color-content-bg);
+      border-radius: 50%;
+      top: -13px;
+      left: -15px;
+      box-shadow: 0px 48px 0 0 var(--color-content-bg),
+                  0px 97px 0 0 var(--color-content-bg),
+                  250px 0px 0 0 var(--color-content-bg),
+                  250px 48px 0 0 var(--color-content-bg),
+                  250px 97px 0 0 var(--color-content-bg)
+    }
+      p{
+          line-height: 1;
+          border:1px solid var(--color-content-bg);
+          padding: 15px 5px;
+          display: block;
+          width: 75%;
+          border-radius: 7px;
+      }
+      span{
+          color: var(--color-content-bg);
+      }
+      .winning-ticket{
+          font-size: 24px;
+      }
+      .winning-prize{
+          font-size: 16px;
+      }
+        &.instant-won{
+          position: relative;
+          background:var(--color-content-faded)!important;
+          .winning-ticket,.winning-prize{
+            font-size: 14px;
+          }
+            .winning-prize{
+            text-decoration: line-through;
+            }
+            .instant-stamp{
+                position: absolute;
+                line-height: 1;
+                top:28px!important;
+                left:13px!important;
+                transform: rotate(-45deg);
+                -webkit-transform: rotate(-45deg);
+                -moz-transform: rotate(-45deg);
+                -o-transform: rotate(-45deg);
+                -ms-transform: rotate(-45deg);
+                span{
+                    background: red;
+                    font-weight: bold;
+                    border-radius:5px;
+                    padding: 3px 5px 0px 5px;
+                    font-size: 14px;
+                }
+            }
+      }
+  }
+}

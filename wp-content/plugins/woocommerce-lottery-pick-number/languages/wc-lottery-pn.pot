@@ -1,0 +1,596 @@
+# Copyright (C) 2021 wpgenie
+# This file is distributed under the same license as the WooCommerce Lottery Pick Number plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Lottery Pick Number 2.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-lottery-pick-number\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2021-11-25T13:20:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.4.0\n"
+"X-Domain: wc-lottery-pn\n"
+
+#. Plugin Name of the plugin
+msgid "WooCommerce Lottery Pick Number"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wpgenie.org/woocommerce-lottery/"
+msgstr ""
+
+#. Description of the plugin
+msgid "WooCommerce Lottery plugin extension for picking lottery number(s), randomly assigning ticket numbers, questions / answers and manually picking winners based on 3rd party lottery number drawings."
+msgstr ""
+
+#. Author of the plugin
+msgid "wpgenie"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://wpgenie.org"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:90
+msgid "Remove this answer?"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:92
+msgid "No data available in table"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:93
+msgid "Showing _START_ to _END_ of _TOTAL_ entries"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:94
+msgid "Showing 0 to 0 of 0 entries"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:95
+msgid "(filtered from _MAX_ total entries)"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:96
+msgid "Show _MENU_ entries"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:97
+msgid "Loading..."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:98
+msgid "Processing..."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:99
+msgid "Search:"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:100
+msgid "No matching records found"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:102
+msgid "First"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:103
+msgid "Last"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:104
+msgid "Next"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:105
+msgid "Previous"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:108
+msgid ": activate to sort column ascending"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:109
+msgid ": activate to sort column descending"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:138
+#: admin/class-wc-lottery-pn-admin.php:159
+#: admin/class-wc-lottery-pn-admin.php:992
+#: admin/class-wc-lottery-pn-admin.php:1029
+#: admin/class-wc-lottery-pn-admin.php:1177
+#: admin/class-wc-lottery-pn-admin.php:1223
+#: admin/class-wc-lottery-pn-admin.php:1291
+#: admin/class-wc-lottery-pn-admin.php:1486
+#: public/class-wc-lottery-pn-public.php:194
+#: public/class-wc-lottery-pn-public.php:668
+#: public/class-wc-lottery-pn-public.php:861
+#: templates/single-product/tabs/lottery-history.php:60
+msgid "Ticket number"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:150
+#: admin/class-wc-lottery-pn-admin.php:160
+#: admin/class-wc-lottery-pn-admin.php:995
+#: admin/class-wc-lottery-pn-admin.php:1032
+#: admin/class-wc-lottery-pn-admin.php:1180
+#: admin/partials/html-product-lottery-answers.php:7
+#: public/class-wc-lottery-pn-public.php:213
+#: public/class-wc-lottery-pn-public.php:222
+#: public/class-wc-lottery-pn-public.php:715
+#: public/class-wc-lottery-pn-public.php:864
+#: templates/single-product/tabs/lottery-history.php:63
+msgid "Answer"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:165
+#: admin/class-wc-lottery-pn-admin.php:1301
+msgid "Order is on-hold because of duplicate ticket number."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:167
+#: admin/class-wc-lottery-pn-admin.php:1303
+msgid "Duplicate ticket number in order"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:283
+msgid "Allow ticket numbers?"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:284
+msgid "Allow customer to pick ticket number(s) "
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:292
+msgid "Use alphabet?"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:299
+msgid "Randomly assign ticket number(s) without ticket number picking"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:300
+msgid "Customer gets random assing ticket number"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:308
+msgid "Sort tickets in tabs?"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:317
+msgid "Number of tickets per tab"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:329
+msgid "Manual winner picking"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:330
+msgid "Pick winners manually when lottery has finished."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:338
+msgid "Force user to answer a question?"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:339
+msgid "Force user to answer a question before adding lottery number to cart"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:347
+msgid "Only alow true answers."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:348
+msgid "Only alow users to pick correct answers"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:365
+msgid "Enter number of winning ticket. Fom 1-%d"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:386
+msgid "Manual pick text"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:387
+msgid "Some text explaining how mmanual winner picking is done."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:724
+msgid "Lottery pick number and answer"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:729
+msgid "Show answers in history tab"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:735
+msgid "Show answers in history only when lottery is finished"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:741
+msgid "Reserve ticket number when user puts it in cart"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:747
+msgid "Hold reserve tickets for n minutes"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:753
+msgid "Show notice for reserving tickets"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:759
+msgid "Remove ticket numbers from orders with wrong answer."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:765
+msgid "Show lucky dip button"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:771
+msgid "Use qty with lucky dip button"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:777
+msgid "Use dropdown for answers"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:783
+msgid "Show notice for wrong answer in user order email"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1017
+msgid "Lottery Data Prior Relist"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1117
+#: templates/single-product/winners-elementor.php:42
+#: templates/single-product/winners.php:69
+#: templates/single-product/winners.php:96
+msgid "Ticket number: "
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1123
+#: templates/single-product/winners-elementor.php:46
+#: templates/single-product/winners.php:75
+#: templates/single-product/winners.php:102
+msgid "Answer: "
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1230
+msgid "Order cancelled because of duplicate ticket number."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1234
+msgid "Order cancelled because someone has reserved that ticket number."
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1335
+#: admin/class-wc-lottery-pn-admin.php:1356
+msgid "Automatic relist lottery"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1349
+msgid "Lottery automatic relist"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1357
+msgid "Enable automatic relisting"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1367
+#: admin/class-wc-lottery-pn-admin.php:1368
+msgid "Relist lottery only if failed"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1378
+#: admin/class-wc-lottery-pn-admin.php:1379
+msgid "Save lottery participants to csv file for export"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1389
+msgid "Relist after n hours"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1402
+msgid "Relist lottery duration in h"
+msgstr ""
+
+#: admin/class-wc-lottery-pn-admin.php:1489
+msgid "Answer number"
+msgstr ""
+
+#: admin/partials/html-meta-box-answers.php:8
+msgid "Question"
+msgstr ""
+
+#: admin/partials/html-meta-box-answers.php:10
+msgid "Ask user a question."
+msgstr ""
+
+#: admin/partials/html-meta-box-answers.php:36
+msgid "Add Answer"
+msgstr ""
+
+#: admin/partials/html-product-lottery-answers.php:13
+msgid "True"
+msgstr ""
+
+#: includes/elementor/widgets/participate_qty.php:19
+msgid "Lottery Participate Qty"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:101
+msgid "You already have selected maximum number of tickets!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:102
+msgid "Max tickets qty is:"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:103
+msgid "Ticket sold!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:104
+msgid "You have already this ticket in your cart!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:105
+#: public/class-wc-lottery-pn-public.php:350
+#: public/class-wc-lottery-pn-public.php:381
+#: public/class-wc-lottery-pn-public.php:490
+msgid "Sorry, you must be logged in to participate in lottery. <a href=\"%s\" class=\"button\">Login &rarr;</a>"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:106
+msgid "Please pick a number. "
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:107
+#: public/class-wc-lottery-pn-public.php:507
+#: templates/global/lottery-participate-button.php:21
+#: templates/global/lottery-participate-button.php:22
+#: templates/single-product/lucky-dip-button.php:21
+#: templates/single-product/lucky-dip-button.php:22
+msgid "Please answer the question."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:108
+msgid "You must pick correct answer."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:251
+msgid "Product %1$s has been removed from your cart because someone purchase that ticket number. Please add it to your cart again by <a href=\"%2$s\">clicking here</a>."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:255
+msgid "Product %1$s has been removed from your cart because someone reserved that ticket number. Please add it to your cart again by <a href=\"%2$s\">clicking here</a>."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:260
+msgid "Product %1$s has been removed from your cart because you have not selected ticket number. Please add it to your cart again by <a href=\"%2$s\">clicking here</a>."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:285
+msgid "Please check cart for duplicate ticket numbers."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:323
+msgid "Product %1$s has not been added to your cart. Please add it to your cart again."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:328
+msgid "Product %1$s has not been added to your cart because someone puchased that ticket number. Please add it to your cart again."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:332
+#: public/class-wc-lottery-pn-public.php:342
+msgid "Product %1$s has not been added to your cart because someone reserved that ticket number. Please add it to your cart again."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:336
+msgid "Product %1$s has not been added to your cart because there is already that product with same ticket number in cart."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:353
+msgid "Product %1$s has not been added to your cart because you have to select ticket number!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:364
+msgid "Product %1$s has not been added to your cart because of problem with your answer!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:371
+msgid "Product %1$s has not been added to your cart because your answer is not correct. Please try it again!!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:376
+msgid "Product %1$s has not been added to your cart because there is some problem with answers. Please contact us!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:384
+msgid "Product %1$s has not been added to your cart because you have to answer question!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:408
+msgid "Ticket numbers will be reserved for %d minutes. After that someone else could reserve or buy the same ticket!"
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:671
+msgid "Invalid ticket number."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:720
+msgid "Your answer is not correct. In order to participate you will need to select right answer, pick your ticket(s) and checkout again."
+msgstr ""
+
+#: public/class-wc-lottery-pn-public.php:832
+msgid "My Tickets"
+msgstr ""
+
+#: templates/global/lottery-participate-button.php:16
+#: templates/single-product/lucky-dip-button.php:31
+msgid "Lucky Dip"
+msgstr ""
+
+#: templates/global/lottery-participate-button.php:27
+#: templates/global/lottery-participate-button.php:28
+#: templates/single-product/lucky-dip-button.php:27
+#: templates/single-product/lucky-dip-button.php:28
+msgid "The maximum allowed quantity is %1$d."
+msgstr ""
+
+#: templates/global/lucky-dip-modal-error.php:8
+msgid "Oops, something went wrong. Please try again."
+msgstr ""
+
+#: templates/global/lucky-dip-modal.php:10
+msgid "Congratulations! Your ticket number %s has been added to cart."
+msgid_plural "Congratulations! Your ticket numbers %s have been added to cart."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/global/lucky-dip-modal.php:13
+msgid "Add more with lucky dip"
+msgstr ""
+
+#: templates/global/lucky-dip-modal.php:16
+msgid "Go to cart"
+msgstr ""
+
+#: templates/myaccount/active-tickets.php:14
+msgid "Active Tickets"
+msgstr ""
+
+#: templates/myaccount/active-tickets.php:15
+msgid "Past Tickets"
+msgstr ""
+
+#: templates/myaccount/active-tickets.php:26
+#: templates/myaccount/past-tickets.php:25
+msgid "Competition"
+msgstr ""
+
+#: templates/myaccount/active-tickets.php:27
+#: templates/myaccount/past-tickets.php:26
+msgid "Tickets"
+msgstr ""
+
+#: templates/myaccount/active-tickets.php:77
+msgid "No active lottery ticket(s) found."
+msgstr ""
+
+#: templates/myaccount/past-tickets.php:76
+msgid "No ticket(s) found."
+msgstr ""
+
+#: templates/single-product/add-to-cart/answers.php:21
+msgid "Answer the question:"
+msgstr ""
+
+#: templates/single-product/add-to-cart/answers.php:27
+msgid "Select answer from dropdown"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:23
+msgid "Lottery History"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:28
+msgid "Lottery has finished"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:30
+msgid "Lottery failed because there were no minimal number of participants"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:35
+msgid "Lottery winners are"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:47
+msgid "Lottery winner is:"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:57
+msgid "Date"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:58
+msgid "User"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:104
+msgid "Lottery started"
+msgstr ""
+
+#: templates/single-product/tabs/lottery-history.php:110
+msgid "Lottery starting"
+msgstr ""
+
+#: templates/single-product/tickets-numbers-tabbed.php:25
+#: templates/single-product/tickets-numbers.php:24
+msgid "Pick your ticket number(s)"
+msgstr ""
+
+#: templates/single-product/tickets-numbers-tabbed.php:78
+#: templates/single-product/tickets-numbers.php:46
+msgid "Sold!"
+msgstr ""
+
+#: templates/single-product/tickets-numbers-tabbed.php:80
+#: templates/single-product/tickets-numbers.php:48
+msgid "Already in your cart!"
+msgstr ""
+
+#: templates/single-product/tickets-numbers-tabbed.php:82
+#: templates/single-product/tickets-numbers.php:50
+msgid "Reserved!"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:22
+#: templates/single-product/winners.php:27
+msgid "Please be patient. We are waiting for some orders to be paid!"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:24
+#: templates/single-product/winners.php:30
+msgid "Please be patient. We are picking winners!"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:35
+#: templates/single-product/winners.php:56
+#: templates/single-product/winners.php:127
+msgid "Winners:"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:39
+#: templates/single-product/winners.php:93
+#: templates/single-product/winners.php:142
+msgid "Winner is:"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:39
+msgid "Example user"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:47
+msgid "Sample Answer"
+msgstr ""
+
+#: templates/single-product/winners-elementor.php:53
+#: templates/single-product/winners.php:110
+#: templates/single-product/winners.php:117
+msgid "There is no winner for this lottery"
+msgstr ""
+
+#: templates/single-product/winners.php:134
+msgid "N/A "
+msgstr ""

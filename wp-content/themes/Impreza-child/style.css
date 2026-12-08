@@ -1,0 +1,83 @@
+/*
+Theme Name: Get Found NI - DIY Raffle Template
+Template: Impreza
+Version: 1.0
+Author:	GETFOUND
+Theme URI: https://competition.demo.getfoundni.co.uk/
+Author URI: https://competition.demo.getfoundni.co.uk/
+License: GPL-2.0+
+License URI: http://www.gnu.org/licenses/gpl-2.0.txt 
+Text Domain: diyraffle
+*/
+
+/*Add your own styles here:*/
+
+
+/* ============================= */
+/*       WooCommerce Forms       */
+/* ============================= */
+
+select {
+    border: 1px solid #ccc  !important; /* Gray border */
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 4px; /* Rounded corners */
+    box-sizing: border-box; /* Includes padding in the width */
+    transition: border-color 0.3s ease; /* Smooth transition on focus */
+}
+
+select.country_select {
+    border: 1px solid #ccc; /* Gray border */
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 4px;
+    width: 100%;
+    background-color: white !important;
+    background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2240%22 height=%2240%22 viewBox=%220 0 40 40%22 fill=%22none%22%3E%3Cpath d=%22M10 15L15 10L20 15%22 stroke=%22%2333B5F7%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E');
+    background-position: right 10px center;
+    background-repeat: no-repeat;
+    appearance: none; /* Remove default appearance */
+}
+
+input:not([type=submit]), textarea, select {
+    font-size: var(--inputs-font-size);
+    border: 1px solid #060606;
+    border-radius: 5px;
+    padding: 5px !important;
+    background: none;
+    transition: all 0.2s;
+}
+
+.select2-results {
+    display: block;
+    color: black;
+    background-color: white;
+}
+
+.select2-selection {
+border: #3f3f3f 1px solid;
+padding: 10px;
+border-radius: 10px;
+transition: all 0.2s;
+}
+
+.select2-selection:hover{
+    background-color: gray;
+}
+
+.select2-results__option--highlighted {
+    color : #000 !important;
+}
+
+
+.select2-search--dropdown input[type=text]{
+    background-color: #ffffff !important;
+    border: 1px solid #434343 !important;
+}
+
+.woocommerce-product-gallery ol {
+    flex-wrap: nowrap !important;
+}
+.xoo-el-inmodal {
+    font-family: 'Ubuntu', sans-serif !important;
+}

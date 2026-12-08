@@ -1,0 +1,55 @@
+# Translation of Plugins - Autocomplete WooCommerce Orders - Stable (latest release) in English (UK)
+# This file is distributed under the same license as the Plugins - Autocomplete WooCommerce Orders - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2020-09-17 15:32:15+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.4\n"
+"Language: en_GB\n"
+"Project-Id-Version: Plugins - Autocomplete WooCommerce Orders - Stable (latest release)\n"
+
+#: lib/backend/view/tabs.php:12 vendor_packages/wp-plugin-table-links.php:18
+msgid "Support"
+msgstr "Support"
+
+#: lib/backend/view/header.php:16 lib/backend/view/tabs.php:13
+#: vendor_packages/wp-plugin-table-links.php:23
+msgid "Documentation"
+msgstr "Documentation"
+
+#: lib/backend/class-settings.php:225
+msgid "Specify how you want the plugin to work."
+msgstr "Specify how you want the plugin to work."
+
+#: lib/backend/class-settings.php:223
+msgid "Mode"
+msgstr "Mode"
+
+#: lib/backend/class-settings.php:190 lib/backend/class-settings.php:217
+msgid "Autocomplete Orders"
+msgstr "Autocomplete Orders"
+
+#: lib/backend/view/tabs.php:10 vendor_packages/wp-plugin-table-links.php:8
+msgid "Settings"
+msgstr "Settings"
+
+#. Author URI of the plugin
+msgid "https://quadlayers.com"
+msgstr "https://quadlayers.com"
+
+#. Author of the plugin
+#: jetpack_vendor/quadlayers/wp-plugin-suggestions/src/view/suggestions.php:79
+#: lib/backend/view/header.php:37
+msgid "QuadLayers"
+msgstr "QuadLayers"
+
+#. Description of the plugin
+msgid "Autocomplete your WooCommerce orders with ease. This plugins works with most major payment providers including PayPal, SagePay and Stripe."
+msgstr "Autocomplete your WooCommerce orders with ease. This plugins works with most major payment providers including PayPal, SagePay and Stripe."
+
+#. Plugin Name of the plugin
+msgid "Autocomplete WooCommerce Orders"
+msgstr "Autocomplete WooCommerce Orders"
